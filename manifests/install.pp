@@ -13,7 +13,7 @@
 #
 class mit_krb5::install($packages = undef) {
   if $packages {
-    if is_array($packages) {
+    if $packages =~ Array {
       $install = flatten($packages)
     } else {
       $install = [$packages]
