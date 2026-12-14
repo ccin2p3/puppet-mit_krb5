@@ -104,7 +104,7 @@ define mit_krb5::dbmodules(
     order   => '30dbmodules_header',
     content => "\n[dbmodules]\n",
   })
-  if (! empty($mit_krb5::db_module_dir)) {
+  if (! $mit_krb5::db_module_dir.empty) {
     ensure_resource('concat::fragment', 'mit_krb5::dbmodules_db_module_dir', {
       target  => $mit_krb5::krb5_conf_path,
       order   => '31dbmodules_db_module_dir',
