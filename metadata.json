@@ -3,7 +3,7 @@
   "dependencies": [
     {
       "name": "puppetlabs/stdlib",
-      "version_requirement": ">=4.13.0 <9.0.0"
+      "version_requirement": ">= 4.13.0 < 11.0.0"
     },
     {
       "name": "puppetlabs/concat",
@@ -56,7 +56,7 @@
   "requirements": [
     {
       "name": "puppet",
-      "version_requirement": ">= 4.7.0 < 8.0.0"
+      "version_requirement": ">= 4.7.0 < 9.0.0"
     }
   ],
   "source": "https://github.com/ccin2p3/puppet-mit_krb5.git",
